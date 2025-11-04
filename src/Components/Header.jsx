@@ -1,3 +1,4 @@
+import { ChevronLeft} from 'lucide-react';
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
 export default function Header({ action }) {
@@ -8,9 +9,8 @@ export default function Header({ action }) {
   return (
       <>
           <div className="header">
-          <button className='cancel' onClick={handleCancel}>Cancel</button>
+          <button className='cancel' onClick={handleCancel}><ChevronLeft color='#45b6fe' size={35}/></button>
           <h3>{action.name}</h3>
-          <button className='done' disabled>Done</button>
           </div>
       </>
   )

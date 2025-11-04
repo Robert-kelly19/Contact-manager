@@ -1,3 +1,4 @@
+import { Contact } from "lucide-react";
 import React from "react";
 import { useNavigate } from "react-router-dom";
 export default function Navbar() {
@@ -6,24 +7,12 @@ export default function Navbar() {
     navigate("/AddContact");
   }
 
-  function handleList() {
-    navigate("/list");
-  }
+ 
   return (
     <>
       <div className="action">
         <div className="action1">
-          <svg
-            onClick={handleList}
-            xmlns="http://www.w3.org/2000/svg"
-            height="30px"
-            viewBox="0 -960 960 960"
-            width="40px"
-            fill="#45b6fe"
-          >
-            <path d="M400-80 0-480l400-400 61 61.67L122.67-480 461-141.67 400-80Z" />
-          </svg>
-          <p onClick={handleList}>List</p>
+          <Contact color="#45b6fe" size={35}/><p>Contacts</p>
         </div>
         <div className="action2">
           <svg
@@ -38,7 +27,6 @@ export default function Navbar() {
           </svg>
         </div>
       </div>
-      <h1>Contacts</h1>
       <div className="find">
         <input type="text" placeholder="Search" className="search" />
         <svg
