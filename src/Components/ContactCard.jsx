@@ -5,11 +5,18 @@ export default function ContactCard({ contact }) {
   function handleEditContact() {
     navigate("/EditContact");
   }
+  const word = contact.name;
+  const fisrtLetter = word.split(" ");
+  const joinLetter = fisrtLetter.map((word) => word.charAt(0)).join("");
   return (
     <>
       <div className="contact">
         <div className="info">
-          <img src={contact.url} alt={contact.name} />
+          {contact.url ? (
+            <img src={contact.url} alt="avatar" className="avatar" />
+          ) : (
+            <div className="avatar1">{joinLetter}</div>
+          )}
           <div className="info1">
             <h2>{contact.name}</h2>
             <p>{contact.number}</p>
